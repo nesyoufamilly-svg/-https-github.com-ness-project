@@ -1,0 +1,16 @@
+{
+  "name": "big-icon-app-cordova",
+  "displayName": "Big Icon App (Cordova)",
+  "version": "1.0.0",
+  "description": "Cordova wrapper for Big Icon App",
+  "cordova": {
+    "platforms": [
+      "android"
+    ],
+    "plugins": []
+  },
+  "devDependencies": {
+    "cordova-android": "^11.0.0"
+  }
+}
+
